@@ -1,0 +1,1411 @@
+{
+  "u1": {
+    "n_elite": 22680,
+    "n_non_elite": 7374,
+    "h_index_test": {
+      "label": "h_index: non_elite vs elite",
+      "n_a": 6897,
+      "n_b": 21716,
+      "mean_a": 22.271,
+      "mean_b": 24.206,
+      "median_a": 18.0,
+      "median_b": 19.0,
+      "U": 70562955.0,
+      "p": 0.0,
+      "d": -0.099
+    },
+    "career_moves_test": {
+      "label": "career_moves: non_elite vs elite",
+      "n_a": 4218,
+      "n_b": 13605,
+      "mean_a": 0.833,
+      "mean_b": 0.639,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "U": 30519835.0,
+      "p": 0.0,
+      "d": 0.155
+    },
+    "international_test": {
+      "label": "international_exp: non_elite vs elite",
+      "n_a": 7374,
+      "n_b": 22680,
+      "mean_a": 0.115,
+      "mean_b": 0.103,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "U": 84684198.0,
+      "p": 0.002,
+      "d": 0.041
+    },
+    "paired_journal_test": {
+      "n_journals": 298,
+      "mean_gap": -3.07,
+      "median_gap": -2.9,
+      "t_stat": -8.274,
+      "p": 0.0
+    },
+    "ols_journal_fe": {
+      "n": 28613,
+      "r2": 0.0044,
+      "r2_adj": 0.0043,
+      "f_stat": 125.827,
+      "f_pval": 0.0,
+      "coeffs": {
+        "is_non_elite_dm": {
+          "beta": -3.0577,
+          "se": 0.2726,
+          "p": 0.0
+        },
+        "const": {
+          "beta": -0.0,
+          "se": 0.1086,
+          "p": 1.0
+        }
+      }
+    },
+    "top_compensating_journals": [
+      {
+        "journal": "Energy Economics",
+        "rating": "A*",
+        "elite_mean_h": 29.615384615384617,
+        "non_elite_mean_h": 59.8,
+        "gap": 30.18461538461538
+      },
+      {
+        "journal": "Technovation",
+        "rating": "A",
+        "elite_mean_h": 24.444444444444443,
+        "non_elite_mean_h": 40.3125,
+        "gap": 15.868055555555557
+      },
+      {
+        "journal": "Journal of Business Finance & Accounting",
+        "rating": "A*",
+        "elite_mean_h": 23.64788732394366,
+        "non_elite_mean_h": 38.833333333333336,
+        "gap": 15.185446009389675
+      },
+      {
+        "journal": "Information Systems Research",
+        "rating": "A*",
+        "elite_mean_h": 17.723076923076924,
+        "non_elite_mean_h": 32.22222222222222,
+        "gap": 14.499145299145297
+      },
+      {
+        "journal": "Psychology & Marketing",
+        "rating": "A",
+        "elite_mean_h": 22.884615384615383,
+        "non_elite_mean_h": 36.125,
+        "gap": 13.240384615384617
+      },
+      {
+        "journal": "Structural Equation Modeling: A Multidisciplinary Journal",
+        "rating": "A",
+        "elite_mean_h": 41.806451612903224,
+        "non_elite_mean_h": 54.92307692307692,
+        "gap": 13.116625310173696
+      },
+      {
+        "journal": "Journal of Retailing",
+        "rating": "A*",
+        "elite_mean_h": 18.177419354838708,
+        "non_elite_mean_h": 28.642857142857142,
+        "gap": 10.465437788018434
+      },
+      {
+        "journal": "China Journal of Accounting Research",
+        "rating": "A",
+        "elite_mean_h": 21.272727272727273,
+        "non_elite_mean_h": 31.0,
+        "gap": 9.727272727272727
+      },
+      {
+        "journal": "Omega",
+        "rating": "A",
+        "elite_mean_h": 19.225,
+        "non_elite_mean_h": 28.666666666666668,
+        "gap": 9.441666666666666
+      },
+      {
+        "journal": "Econometric Theory",
+        "rating": "A*",
+        "elite_mean_h": 16.976190476190474,
+        "non_elite_mean_h": 26.0,
+        "gap": 9.023809523809526
+      }
+    ]
+  },
+  "u2": {
+    "n_matched": 808,
+    "ols_r2": 0.461,
+    "above": [
+      {
+        "n": "New York University",
+        "c": "R1_elite",
+        "s": 1421.0,
+        "h": 9,
+        "r": 1179.01,
+        "mh": 27.3
+      },
+      {
+        "n": "Copenhagen Business School",
+        "c": "R1_elite",
+        "s": 991.0,
+        "h": 10,
+        "r": 748.99,
+        "mh": 23.3
+      },
+      {
+        "n": "Arizona State University",
+        "c": "R1_elite",
+        "s": 903.0,
+        "h": 18,
+        "r": 660.85,
+        "mh": 27.6
+      },
+      {
+        "n": "Northwestern University",
+        "c": "R1_elite",
+        "s": 842.0,
+        "h": 13,
+        "r": 599.94,
+        "mh": 25.1
+      },
+      {
+        "n": "Indiana University",
+        "c": "R1_elite",
+        "s": 838.0,
+        "h": 15,
+        "r": 595.9,
+        "mh": 21.5
+      },
+      {
+        "n": "Harvard University",
+        "c": "R1_elite",
+        "s": 819.0,
+        "h": 11,
+        "r": 576.97,
+        "mh": 31.0
+      },
+      {
+        "n": "Cornell University",
+        "c": "R1_elite",
+        "s": 812.0,
+        "h": 17,
+        "r": 569.86,
+        "mh": 23.2
+      },
+      {
+        "n": "London School of Economics",
+        "c": "R1_elite",
+        "s": 789.0,
+        "h": 15,
+        "r": 546.9,
+        "mh": 23.1
+      },
+      {
+        "n": "Columbia University",
+        "c": "R1_elite",
+        "s": 781.0,
+        "h": 8,
+        "r": 539.03,
+        "mh": 24.5
+      },
+      {
+        "n": "University of Michigan",
+        "c": "R1_elite",
+        "s": 930.0,
+        "h": 10018,
+        "r": 504.99,
+        "mh": 25.5
+      },
+      {
+        "n": "City University of Hong Kong",
+        "c": "R1_elite",
+        "s": 738.0,
+        "h": 12,
+        "r": 495.96,
+        "mh": 28.8
+      },
+      {
+        "n": "University of Hong Kong",
+        "c": "R1_elite",
+        "s": 737.0,
+        "h": 85,
+        "r": 493.62,
+        "mh": 26.5
+      },
+      {
+        "n": "Stanford University",
+        "c": "R1_elite",
+        "s": 710.0,
+        "h": 15,
+        "r": 467.9,
+        "mh": 29.7
+      },
+      {
+        "n": "University of Toronto",
+        "c": "R1_elite",
+        "s": 691.0,
+        "h": 163,
+        "r": 446.19,
+        "mh": 23.2
+      },
+      {
+        "n": "Michigan State University",
+        "c": "R1_elite",
+        "s": 685.0,
+        "h": 19,
+        "r": 442.83,
+        "mh": 29.3
+      },
+      {
+        "n": "Ohio State University",
+        "c": "R1_elite",
+        "s": 676.0,
+        "h": 12,
+        "r": 433.96,
+        "mh": 25.5
+      },
+      {
+        "n": "University of Pennsylvania",
+        "c": "R1_elite",
+        "s": 1026.0,
+        "h": 19546,
+        "r": 426.77,
+        "mh": 22.7
+      },
+      {
+        "n": "University of Maryland",
+        "c": "R1_elite",
+        "s": 777.0,
+        "h": 6385,
+        "r": 418.42,
+        "mh": 28.2
+      },
+      {
+        "n": "Erasmus University Rotterdam",
+        "c": "R1_elite",
+        "s": 646.0,
+        "h": 1,
+        "r": 404.16,
+        "mh": 24.1
+      },
+      {
+        "n": "University of Chicago",
+        "c": "R1_elite",
+        "s": 832.0,
+        "h": 10423,
+        "r": 399.59,
+        "mh": 26.6
+      },
+      {
+        "n": "Hong Kong Polytechnic University",
+        "c": "R1_elite",
+        "s": 619.0,
+        "h": 5,
+        "r": 377.08,
+        "mh": 29.6
+      },
+      {
+        "n": "National University of Singapore",
+        "c": "R1_elite",
+        "s": 611.0,
+        "h": 14,
+        "r": 368.92,
+        "mh": 26.3
+      },
+      {
+        "n": "University of Melbourne",
+        "c": "R1_elite",
+        "s": 613.0,
+        "h": 372,
+        "r": 364.37,
+        "mh": 22.7
+      },
+      {
+        "n": "University of Oxford",
+        "c": "R1_elite",
+        "s": 620.0,
+        "h": 1190,
+        "r": 356.41,
+        "mh": 26.8
+      },
+      {
+        "n": "Rutgers University",
+        "c": "R1_elite",
+        "s": 589.0,
+        "h": 12,
+        "r": 346.96,
+        "mh": 23.5
+      }
+    ],
+    "below": [
+      {
+        "n": "University of Cincinnati",
+        "c": "R1_elite",
+        "s": 123.0,
+        "h": 14090,
+        "r": -376.47,
+        "mh": 17.8
+      },
+      {
+        "n": "Rutgers",
+        "c": "other",
+        "s": 8.0,
+        "h": 18361,
+        "r": -310.5,
+        "mh": 9.0
+      },
+      {
+        "n": "University of Louisville",
+        "c": "R1_elite",
+        "s": 67.0,
+        "h": 4372,
+        "r": -254.77,
+        "mh": 22.0
+      },
+      {
+        "n": "University of Toledo",
+        "c": "R1_elite",
+        "s": 14.0,
+        "h": 1374,
+        "r": -252.95,
+        "mh": 21.0
+      },
+      {
+        "n": "University of New Mexico",
+        "c": "R1_elite",
+        "s": 92.0,
+        "h": 5571,
+        "r": -251.69,
+        "mh": 18.1
+      },
+      {
+        "n": "New Jersey Institute of Technology",
+        "c": "R1_elite",
+        "s": 31.0,
+        "h": 1632,
+        "r": -240.67,
+        "mh": 18.9
+      },
+      {
+        "n": "Toulouse Business School",
+        "c": "R1_elite",
+        "s": 3.0,
+        "h": 4,
+        "r": -238.9,
+        "mh": 8.0
+      },
+      {
+        "n": "University at Buffalo",
+        "c": "R1_elite",
+        "s": 141.0,
+        "h": 7540,
+        "r": -238.7,
+        "mh": 22.3
+      },
+      {
+        "n": "Clarkson University",
+        "c": "R1_elite",
+        "s": 4.0,
+        "h": 8,
+        "r": -237.97,
+        "mh": 2.0
+      },
+      {
+        "n": "Rotterdam School of Management",
+        "c": "R1_elite",
+        "s": 4.0,
+        "h": 6,
+        "r": -237.94,
+        "mh": 24.0
+      },
+      {
+        "n": "Ut Dallas",
+        "c": "R1_elite",
+        "s": 4.0,
+        "h": 4,
+        "r": -237.9,
+        "mh": 16.0
+      },
+      {
+        "n": "University of Denver",
+        "c": "R1_elite",
+        "s": 83.0,
+        "h": 4320,
+        "r": -237.82,
+        "mh": 19.5
+      },
+      {
+        "n": "Creighton University",
+        "c": "R1_elite",
+        "s": 7.0,
+        "h": 4,
+        "r": -234.9,
+        "mh": 11.5
+      },
+      {
+        "n": "Uc Berkeley",
+        "c": "R1_elite",
+        "s": 8.0,
+        "h": 4,
+        "r": -233.9,
+        "mh": 19.0
+      },
+      {
+        "n": "University of Texas at El Paso",
+        "c": "R1_elite",
+        "s": 35.0,
+        "h": 1354,
+        "r": -231.58,
+        "mh": 14.9
+      },
+      {
+        "n": "University of Vermont",
+        "c": "R1_elite",
+        "s": 80.0,
+        "h": 3532,
+        "r": -226.41,
+        "mh": 28.6
+      },
+      {
+        "n": "Providence College",
+        "c": "R1_elite",
+        "s": 30.0,
+        "h": 620,
+        "r": -223.16,
+        "mh": 7.9
+      },
+      {
+        "n": "Worcester Polytechnic Institute",
+        "c": "R1_elite",
+        "s": 40.0,
+        "h": 1086,
+        "r": -221.68,
+        "mh": 44.5
+      },
+      {
+        "n": "Memorial University of Newfoundland",
+        "c": "R1_elite",
+        "s": 23.0,
+        "h": 28,
+        "r": -219.34,
+        "mh": 15.4
+      },
+      {
+        "n": "University of Saskatchewan",
+        "c": "R1_elite",
+        "s": 24.0,
+        "h": 14,
+        "r": -218.08,
+        "mh": 21.6
+      },
+      {
+        "n": "Illinois Institute of Technology",
+        "c": "R1_elite",
+        "s": 31.0,
+        "h": 355,
+        "r": -217.32,
+        "mh": 19.1
+      },
+      {
+        "n": "Insper",
+        "c": "R1_elite",
+        "s": 29.0,
+        "h": 2,
+        "r": -212.86,
+        "mh": 19.5
+      },
+      {
+        "n": "Montpellier Business School",
+        "c": "R1_elite",
+        "s": 31.0,
+        "h": 1,
+        "r": -210.84,
+        "mh": 21.7
+      },
+      {
+        "n": "Stevens Institute of Technology",
+        "c": "R1_elite",
+        "s": 64.0,
+        "h": 1662,
+        "r": -208.22,
+        "mh": 23.1
+      },
+      {
+        "n": "Montana State University",
+        "c": "R1_elite",
+        "s": 34.0,
+        "h": 3,
+        "r": -207.88,
+        "mh": 14.4
+      }
+    ],
+    "boise_state": {
+      "institution": "Boise State University",
+      "weighted_seats": 55.0,
+      "hiring_volume": 16,
+      "residual": 9.82,
+      "rank": 247,
+      "percentile": 69.6
+    },
+    "residual_h_correlation": {
+      "r": 0.093,
+      "p": 0.0088,
+      "n": 796
+    }
+  },
+  "u3": {
+    "n_bc": 160,
+    "n_rising": 97,
+    "n_flat": 63,
+    "comparisons": {
+      "multi_board": {
+        "label": "multi_board: rising vs flat",
+        "n_a": 97,
+        "n_b": 63,
+        "mean_a": 0.152,
+        "mean_b": 0.154,
+        "median_a": 0.102,
+        "median_b": 0.083,
+        "U": 3193.5,
+        "p": 0.6298,
+        "d": -0.009
+      },
+      "elite_share": {
+        "label": "elite_share: rising vs flat",
+        "n_a": 97,
+        "n_b": 63,
+        "mean_a": 0.416,
+        "mean_b": 0.428,
+        "median_a": 0.411,
+        "median_b": 0.447,
+        "U": 2927.0,
+        "p": 0.6547,
+        "d": -0.051
+      },
+      "n_countries": {
+        "label": "n_countries: rising vs flat",
+        "n_a": 97,
+        "n_b": 63,
+        "mean_a": 9.763,
+        "mean_b": 8.286,
+        "median_a": 9.0,
+        "median_b": 8.0,
+        "U": 3290.0,
+        "p": 0.413,
+        "d": 0.246
+      },
+      "mean_tenure": {
+        "label": "mean_tenure: rising vs flat",
+        "n_a": 79,
+        "n_b": 53,
+        "mean_a": 11.341,
+        "mean_b": 11.829,
+        "median_a": 10.913,
+        "median_b": 11.261,
+        "U": 1975.5,
+        "p": 0.5854,
+        "d": -0.138
+      },
+      "pct_recent_appointees": {
+        "label": "pct_recent_appointees: rising vs flat",
+        "n_a": 79,
+        "n_b": 53,
+        "mean_a": 0.38,
+        "mean_b": 0.316,
+        "median_a": 0.364,
+        "median_b": 0.308,
+        "U": 2578.5,
+        "p": 0.0244,
+        "d": 0.473
+      },
+      "mean_career_moves": {
+        "label": "mean_career_moves: rising vs flat",
+        "n_a": 65,
+        "n_b": 44,
+        "mean_a": 1.876,
+        "mean_b": 1.843,
+        "median_a": 1.9,
+        "median_b": 1.732,
+        "U": 1514.5,
+        "p": 0.6038,
+        "d": 0.057
+      },
+      "pct_international": {
+        "label": "pct_international: rising vs flat",
+        "n_a": 65,
+        "n_b": 44,
+        "mean_a": 0.414,
+        "mean_b": 0.407,
+        "median_a": 0.407,
+        "median_b": 0.405,
+        "U": 1452.0,
+        "p": 0.8942,
+        "d": 0.044
+      },
+      "mean_h": {
+        "label": "mean_h: rising vs flat",
+        "n_a": 97,
+        "n_b": 62,
+        "mean_a": 20.582,
+        "mean_b": 19.758,
+        "median_a": 19.808,
+        "median_b": 19.926,
+        "U": 3117.5,
+        "p": 0.6977,
+        "d": 0.094
+      },
+      "board_size": {
+        "label": "board_size: rising vs flat",
+        "n_a": 97,
+        "n_b": 63,
+        "mean_a": 51.588,
+        "mean_b": 49.286,
+        "median_a": 43.0,
+        "median_b": 48.0,
+        "U": 2799.0,
+        "p": 0.3712,
+        "d": 0.069
+      }
+    },
+    "distance_to_a": {
+      "label": "distance_to_A: rising vs flat",
+      "n_a": 97,
+      "n_b": 63,
+      "mean_a": 0.897,
+      "mean_b": 0.902,
+      "median_a": 0.883,
+      "median_b": 0.876,
+      "U": 3011.0,
+      "p": 0.8779,
+      "d": -0.017
+    },
+    "ols_bc_slope": {
+      "n": 159,
+      "r2": 0.0752,
+      "r2_adj": -0.0588,
+      "f_stat": 0.561,
+      "f_pval": 0.9328,
+      "coeffs": {
+        "multi_board": {
+          "beta": -0.0297,
+          "se": 0.0518,
+          "p": 0.5678
+        },
+        "elite_share": {
+          "beta": -0.0113,
+          "se": 0.0412,
+          "p": 0.7853
+        },
+        "n_countries": {
+          "beta": 0.0039,
+          "se": 0.0023,
+          "p": 0.0867
+        },
+        "mean_h": {
+          "beta": -0.0004,
+          "se": 0.0012,
+          "p": 0.7098
+        },
+        "board_size": {
+          "beta": -0.0004,
+          "se": 0.0004,
+          "p": 0.2989
+        }
+      }
+    }
+  },
+  "u4": {
+    "n_anglo_h": 11770,
+    "n_outsider_h": 7364,
+    "h_index_test": {
+      "label": "h_index: outsider vs anglo",
+      "n_a": 7364,
+      "n_b": 11770,
+      "mean_a": 24.258,
+      "mean_b": 25.038,
+      "median_a": 20.0,
+      "median_b": 20.0,
+      "U": 42332279.5,
+      "p": 0.0069,
+      "d": -0.04
+    },
+    "ols_slope_outsider": {
+      "n": 367,
+      "r2": 0.102,
+      "r2_adj": 0.0556,
+      "f_stat": 2.197,
+      "f_pval": 0.0035,
+      "coeffs": {
+        "outsider_share": {
+          "beta": 0.1421,
+          "se": 0.0969,
+          "p": 0.1433
+        },
+        "is_astar": {
+          "beta": 0.0082,
+          "se": 0.0364,
+          "p": 0.8227
+        }
+      }
+    },
+    "decade_trend": [
+      {
+        "decade": 1960,
+        "n": 28,
+        "outsider_share": 0.25
+      },
+      {
+        "decade": 1970,
+        "n": 126,
+        "outsider_share": 0.214
+      },
+      {
+        "decade": 1980,
+        "n": 433,
+        "outsider_share": 0.254
+      },
+      {
+        "decade": 1990,
+        "n": 1269,
+        "outsider_share": 0.367
+      },
+      {
+        "decade": 2000,
+        "n": 3519,
+        "outsider_share": 0.398
+      },
+      {
+        "decade": 2010,
+        "n": 5946,
+        "outsider_share": 0.408
+      },
+      {
+        "decade": 2020,
+        "n": 1957,
+        "outsider_share": 0.425
+      }
+    ],
+    "top_20_non_anglo_countries": [
+      {
+        "country": "CN",
+        "seats": 983
+      },
+      {
+        "country": "DE",
+        "seats": 727
+      },
+      {
+        "country": "NL",
+        "seats": 574
+      },
+      {
+        "country": "FR",
+        "seats": 545
+      },
+      {
+        "country": "IT",
+        "seats": 515
+      },
+      {
+        "country": "HK",
+        "seats": 355
+      },
+      {
+        "country": "CH",
+        "seats": 276
+      },
+      {
+        "country": "ES",
+        "seats": 258
+      },
+      {
+        "country": "SG",
+        "seats": 254
+      },
+      {
+        "country": "DK",
+        "seats": 232
+      },
+      {
+        "country": "SE",
+        "seats": 220
+      },
+      {
+        "country": "IN",
+        "seats": 203
+      },
+      {
+        "country": "FI",
+        "seats": 201
+      },
+      {
+        "country": "KR",
+        "seats": 185
+      },
+      {
+        "country": "IL",
+        "seats": 181
+      },
+      {
+        "country": "AT",
+        "seats": 165
+      },
+      {
+        "country": "BE",
+        "seats": 151
+      },
+      {
+        "country": "IE",
+        "seats": 136
+      },
+      {
+        "country": "JP",
+        "seats": 132
+      },
+      {
+        "country": "NO",
+        "seats": 132
+      }
+    ],
+    "n_journals_with_outsider_data": 371,
+    "coverage_note": "19134 with h-index + country out of ~34415 valid members on A*/A boards"
+  },
+  "u5": {
+    "n_members": 6006,
+    "generation_counts": {
+      "mid": 1732,
+      "late_bloomer": 2951,
+      "traditional": 1323
+    },
+    "profiles": {
+      "late_bloomer": {
+        "n": 2951,
+        "elite_share": 0.663,
+        "mean_h": 16.3,
+        "median_h": 13.0,
+        "mean_h_per_year": 1.95,
+        "n_with_h": 2918,
+        "roles": {
+          "board_member": 1622,
+          "associate_editor": 812,
+          "editor_in_chief": 287,
+          "senior_editor": 118,
+          "advisory": 112
+        }
+      },
+      "mid": {
+        "n": 1732,
+        "elite_share": 0.649,
+        "mean_h": 24.5,
+        "median_h": 21.0,
+        "mean_h_per_year": 1.181,
+        "n_with_h": 1727,
+        "roles": {
+          "board_member": 856,
+          "associate_editor": 488,
+          "editor_in_chief": 212,
+          "senior_editor": 99,
+          "advisory": 77
+        }
+      },
+      "traditional": {
+        "n": 1323,
+        "elite_share": 0.649,
+        "mean_h": 37.5,
+        "median_h": 32.0,
+        "mean_h_per_year": 1.076,
+        "n_with_h": 1314,
+        "roles": {
+          "board_member": 702,
+          "associate_editor": 295,
+          "editor_in_chief": 140,
+          "advisory": 122,
+          "senior_editor": 64
+        }
+      }
+    },
+    "h_per_year_test": {
+      "label": "h_per_year: late_bloomer vs traditional",
+      "n_a": 2918,
+      "n_b": 1314,
+      "mean_a": 1.95,
+      "mean_b": 1.076,
+      "median_a": 1.267,
+      "median_b": 0.926,
+      "U": 2438492.0,
+      "p": 0.0,
+      "d": 0.334
+    },
+    "ols_pct_late_bloomer": {
+      "n": 525,
+      "r2": 0.0839,
+      "r2_adj": 0.0476,
+      "f_stat": 2.308,
+      "f_pval": 0.0011,
+      "coeffs": {
+        "pct_post2010_phd": {
+          "beta": 0.0501,
+          "se": 0.0497,
+          "p": 0.3138
+        }
+      }
+    },
+    "ols_phd_diversity": {
+      "n": 475,
+      "r2": 0.0854,
+      "r2_adj": 0.0451,
+      "f_stat": 2.12,
+      "f_pval": 0.0034,
+      "coeffs": {
+        "phd_std": {
+          "beta": -0.0044,
+          "se": 0.0042,
+          "p": 0.3016
+        }
+      }
+    }
+  },
+  "u6": {
+    "n": 554,
+    "median_board_size": 57.0,
+    "median_multi_board": 0.1384,
+    "cells": {
+      "small_connected": {
+        "n": 112,
+        "mean_slope": 0.0376,
+        "median_slope": 0.0252,
+        "std_slope": 0.2934
+      },
+      "small_insular": {
+        "n": 166,
+        "mean_slope": 0.0305,
+        "median_slope": 0.0146,
+        "std_slope": 0.1263
+      },
+      "large_connected": {
+        "n": 165,
+        "mean_slope": 0.1189,
+        "median_slope": 0.0669,
+        "std_slope": 0.367
+      },
+      "large_insular": {
+        "n": 111,
+        "mean_slope": 0.0245,
+        "median_slope": 0.0151,
+        "std_slope": 0.1946
+      }
+    },
+    "kruskal_wallis": {
+      "H": 12.06,
+      "p": 0.0072
+    },
+    "pairwise_sc_vs_li": {
+      "label": "small_connected vs large_insular",
+      "n_a": 112,
+      "n_b": 111,
+      "mean_a": 0.038,
+      "mean_b": 0.025,
+      "median_a": 0.025,
+      "median_b": 0.015,
+      "U": 6512.5,
+      "p": 0.5389,
+      "d": 0.053
+    },
+    "interaction_ols": {
+      "n": 553,
+      "r2": 0.0973,
+      "r2_adj": 0.0545,
+      "f_stat": 2.273,
+      "f_pval": 0.0005,
+      "coeffs": {
+        "z_board_size": {
+          "beta": -0.0001,
+          "se": 0.0198,
+          "p": 0.9972
+        },
+        "z_multi_board": {
+          "beta": 0.02,
+          "se": 0.0124,
+          "p": 0.1066
+        },
+        "interaction": {
+          "beta": 0.0132,
+          "se": 0.0113,
+          "p": 0.2414
+        },
+        "elite_share": {
+          "beta": -0.0067,
+          "se": 0.0489,
+          "p": 0.8906
+        },
+        "mean_h": {
+          "beta": -0.0018,
+          "se": 0.0016,
+          "p": 0.2551
+        },
+        "n_countries": {
+          "beta": 0.0059,
+          "se": 0.0024,
+          "p": 0.0149
+        }
+      }
+    }
+  },
+  "u7": {
+    "n_members": 16423,
+    "mobility_counts": {
+      "stayer": 10524,
+      "mover": 2920,
+      "moderate": 2979
+    },
+    "profiles": {
+      "stayer": {
+        "n": 10524,
+        "mean_tier_weight": 3.281,
+        "mean_h": 22.8,
+        "n_with_h": 10408,
+        "mean_role_score": 1.71,
+        "mean_career_length": 14.8
+      },
+      "moderate": {
+        "n": 2979,
+        "mean_tier_weight": 3.285,
+        "mean_h": 22.7,
+        "n_with_h": 2962,
+        "mean_role_score": 1.69,
+        "mean_career_length": 15.2
+      },
+      "mover": {
+        "n": 2920,
+        "mean_tier_weight": 3.186,
+        "mean_h": 24.7,
+        "n_with_h": 2904,
+        "mean_role_score": 1.71,
+        "mean_career_length": 20.4
+      }
+    },
+    "h_index_test": {
+      "label": "h_index: mover vs stayer",
+      "n_a": 2904,
+      "n_b": 10408,
+      "mean_a": 24.709,
+      "mean_b": 22.81,
+      "median_a": 20.0,
+      "median_b": 18.0,
+      "U": 16079773.0,
+      "p": 0.0,
+      "d": 0.1
+    },
+    "tier_weight_test": {
+      "label": "tier_weight: mover vs stayer",
+      "n_a": 2920,
+      "n_b": 10524,
+      "mean_a": 3.186,
+      "mean_b": 3.281,
+      "median_a": 3.0,
+      "median_b": 3.0,
+      "U": 14494919.0,
+      "p": 0.0,
+      "d": -0.11
+    },
+    "ols_person_level": {
+      "n": 11438,
+      "r2": 0.0019,
+      "r2_adj": 0.0016,
+      "f_stat": 7.082,
+      "f_pval": 0.0001,
+      "coeffs": {
+        "is_mover": {
+          "beta": -0.0534,
+          "se": 0.0203,
+          "p": 0.0086
+        },
+        "is_moderate": {
+          "beta": 0.0386,
+          "se": 0.0201,
+          "p": 0.0541
+        },
+        "career_length": {
+          "beta": -0.0013,
+          "se": 0.0008,
+          "p": 0.1156
+        }
+      }
+    },
+    "ols_journal_level": {
+      "n": 510,
+      "r2": 0.1023,
+      "r2_adj": 0.0598,
+      "f_stat": 2.408,
+      "f_pval": 0.0003,
+      "coeffs": {
+        "pct_movers": {
+          "beta": -0.0039,
+          "se": 0.1298,
+          "p": 0.9762
+        },
+        "board_size": {
+          "beta": 0.0004,
+          "se": 0.0002,
+          "p": 0.0251
+        },
+        "elite_share": {
+          "beta": -0.057,
+          "se": 0.0555,
+          "p": 0.3051
+        },
+        "multi_board": {
+          "beta": 0.1575,
+          "se": 0.0821,
+          "p": 0.0559
+        }
+      }
+    }
+  },
+  "u8": {
+    "group_counts": {
+      "legacy_r1": 8748,
+      "other": 13842,
+      "aspirant_r2": 7807,
+      "mover_r1": 241
+    },
+    "comparisons": {
+      "h_index_mover_vs_legacy": {
+        "label": "h_index: mover vs legacy R1",
+        "n_a": 230,
+        "n_b": 8292,
+        "mean_a": 18.752,
+        "mean_b": 23.297,
+        "median_a": 14.0,
+        "median_b": 18.0,
+        "U": 825894.5,
+        "p": 0.0005,
+        "d": -0.23
+      },
+      "h_index_mover_vs_aspirant": {
+        "label": "h_index: mover vs aspirant R2",
+        "n_a": 230,
+        "n_b": 7306,
+        "mean_a": 18.752,
+        "mean_b": 19.966,
+        "median_a": 14.0,
+        "median_b": 16.0,
+        "U": 813668.0,
+        "p": 0.4141,
+        "d": -0.071
+      },
+      "n_moves_mover_vs_legacy": {
+        "label": "n_moves: mover vs legacy R1",
+        "n_a": 123,
+        "n_b": 4574,
+        "mean_a": 0.496,
+        "mean_b": 0.529,
+        "median_a": 0.0,
+        "median_b": 0.0,
+        "U": 284957.5,
+        "p": 0.7583,
+        "d": -0.029
+      },
+      "n_moves_mover_vs_aspirant": {
+        "label": "n_moves: mover vs aspirant R2",
+        "n_a": 123,
+        "n_b": 4367,
+        "mean_a": 0.496,
+        "mean_b": 0.853,
+        "median_a": 0.0,
+        "median_b": 0.0,
+        "U": 239869.5,
+        "p": 0.0208,
+        "d": -0.246
+      },
+      "international_mover_vs_legacy": {
+        "label": "international: mover vs legacy R1",
+        "n_a": 241,
+        "n_b": 8748,
+        "mean_a": 0.041,
+        "mean_b": 0.043,
+        "median_a": 0.0,
+        "median_b": 0.0,
+        "U": 1052807.0,
+        "p": 0.9241,
+        "d": -0.006
+      },
+      "international_mover_vs_aspirant": {
+        "label": "international: mover vs aspirant R2",
+        "n_a": 241,
+        "n_b": 7807,
+        "mean_a": 0.041,
+        "mean_b": 0.108,
+        "median_a": 0.0,
+        "median_b": 0.0,
+        "U": 878438.0,
+        "p": 0.001,
+        "d": -0.215
+      },
+      "role_score_mover_vs_legacy": {
+        "label": "role_score: mover vs legacy R1",
+        "n_a": 241,
+        "n_b": 8748,
+        "mean_a": 1.734,
+        "mean_b": 1.672,
+        "median_a": 1.0,
+        "median_b": 1.0,
+        "U": 1044650.0,
+        "p": 0.7868,
+        "d": 0.064
+      },
+      "role_score_mover_vs_aspirant": {
+        "label": "role_score: mover vs aspirant R2",
+        "n_a": 241,
+        "n_b": 7807,
+        "mean_a": 1.734,
+        "mean_b": 1.685,
+        "median_a": 1.0,
+        "median_b": 1.0,
+        "U": 929023.0,
+        "p": 0.7085,
+        "d": 0.05
+      }
+    },
+    "board_placement": {
+      "mover_r1": 3.253,
+      "legacy_r1": 3.479,
+      "r1_elite": null,
+      "aspirant_r2": 2.985
+    },
+    "ols_journal_level": {
+      "n": 537,
+      "r2": 0.1024,
+      "r2_adj": 0.0621,
+      "f_stat": 2.544,
+      "f_pval": 0.0001,
+      "coeffs": {
+        "pct_mover_r1": {
+          "beta": -0.3599,
+          "se": 0.755,
+          "p": 0.6338
+        },
+        "board_size": {
+          "beta": 0.0004,
+          "se": 0.0002,
+          "p": 0.0295
+        },
+        "elite_share": {
+          "beta": -0.0279,
+          "se": 0.0489,
+          "p": 0.5693
+        },
+        "multi_board": {
+          "beta": 0.2209,
+          "se": 0.0864,
+          "p": 0.0109
+        }
+      }
+    },
+    "boise_spotlight": {
+      "n_members": 12,
+      "mean_h": 10.6,
+      "mean_moves": 0.33,
+      "mean_tier_weight": 3.083,
+      "h_pctl_among_aspirant_r2": 32.0,
+      "mover_mean_h_for_comparison": 18.8
+    },
+    "mover_institutions": [
+      {
+        "institution": "Baylor University",
+        "n": 29,
+        "mean_h": 19.1,
+        "mean_weight": 3.31
+      },
+      {
+        "institution": "Utah State University",
+        "n": 26,
+        "mean_h": 24.2,
+        "mean_weight": 3.346
+      },
+      {
+        "institution": "University of Texas at San Antonio",
+        "n": 23,
+        "mean_h": 21.4,
+        "mean_weight": 3.391
+      },
+      {
+        "institution": "Ohio University",
+        "n": 23,
+        "mean_h": 22.7,
+        "mean_weight": 3.043
+      },
+      {
+        "institution": "Kent State University",
+        "n": 23,
+        "mean_h": 16.8,
+        "mean_weight": 3.043
+      },
+      {
+        "institution": "Old Dominion University",
+        "n": 22,
+        "mean_h": 20.0,
+        "mean_weight": 3.318
+      },
+      {
+        "institution": "University of Memphis",
+        "n": 21,
+        "mean_h": 16.8,
+        "mean_weight": 3.381
+      },
+      {
+        "institution": "University of Denver",
+        "n": 18,
+        "mean_h": 19.1,
+        "mean_weight": 3.5
+      },
+      {
+        "institution": "University of Colorado Denver",
+        "n": 17,
+        "mean_h": 13.8,
+        "mean_weight": 3.647
+      },
+      {
+        "institution": "North Dakota State University",
+        "n": 9,
+        "mean_h": 16.3,
+        "mean_weight": 3.444
+      },
+      {
+        "institution": "University of Maine",
+        "n": 9,
+        "mean_h": 10.9,
+        "mean_weight": 2.556
+      },
+      {
+        "institution": "University of Louisiana at Lafayette",
+        "n": 6,
+        "mean_h": 10.8,
+        "mean_weight": 2.333
+      },
+      {
+        "institution": "Colorado School of Mines",
+        "n": 6,
+        "mean_h": 23.6,
+        "mean_weight": 3.0
+      },
+      {
+        "institution": "University of Montana",
+        "n": 4,
+        "mean_h": 11.5,
+        "mean_weight": 3.0
+      },
+      {
+        "institution": "The University of Texas at San Antonio",
+        "n": 2,
+        "mean_h": 10.0,
+        "mean_weight": 3.5
+      }
+    ]
+  }
+}

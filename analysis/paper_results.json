@@ -1,0 +1,1505 @@
+{
+  "sample": {
+    "n_journals": 554,
+    "n_upgraded": 48,
+    "n_stable": 475,
+    "n_downgraded": 9,
+    "n_fields": 17,
+    "rating_dist": {
+      "A": 213,
+      "A*": 181,
+      "B": 115,
+      "C": 45
+    }
+  },
+  "a1_upgraded_vs_stable": {
+    "n_upgraded": 48,
+    "n_stable": 475,
+    "n_downgraded": 9,
+    "comparisons": [
+      {
+        "feature": "mean_h",
+        "upgraded_mean": 23.221,
+        "upgraded_med": 22.067,
+        "stable_mean": 21.391,
+        "stable_med": 21.209,
+        "downgraded_mean": 28.488,
+        "p_value": 0.1319,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "elite_share",
+        "upgraded_mean": 0.6,
+        "upgraded_med": 0.636,
+        "stable_mean": 0.532,
+        "stable_med": 0.587,
+        "downgraded_mean": 0.563,
+        "p_value": 0.2331,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "inst_hhi",
+        "upgraded_mean": 0.051,
+        "upgraded_med": 0.024,
+        "stable_mean": 0.05,
+        "stable_med": 0.029,
+        "downgraded_mean": 0.041,
+        "p_value": 0.1339,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "geo_hhi",
+        "upgraded_mean": 0.225,
+        "upgraded_med": 0.188,
+        "stable_mean": 0.304,
+        "stable_med": 0.238,
+        "downgraded_mean": 0.205,
+        "p_value": 0.0079,
+        "significant": "True",
+        "direction": "lower"
+      },
+      {
+        "feature": "n_countries",
+        "upgraded_mean": 13.458,
+        "upgraded_med": 13.0,
+        "stable_mean": 10.947,
+        "stable_med": 10.0,
+        "downgraded_mean": 14.556,
+        "p_value": 0.0163,
+        "significant": "True",
+        "direction": "higher"
+      },
+      {
+        "feature": "multi_board",
+        "upgraded_mean": 0.19,
+        "upgraded_med": 0.161,
+        "stable_mean": 0.184,
+        "stable_med": 0.138,
+        "downgraded_mean": 0.101,
+        "p_value": 0.0676,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "board_size",
+        "upgraded_mean": 73.062,
+        "upgraded_med": 59.0,
+        "stable_mean": 79.236,
+        "stable_med": 57.0,
+        "downgraded_mean": 85.333,
+        "p_value": 0.3518,
+        "significant": "False",
+        "direction": "lower"
+      },
+      {
+        "feature": "pct_ae",
+        "upgraded_mean": 0.314,
+        "upgraded_med": 0.125,
+        "stable_mean": 0.22,
+        "stable_med": 0.053,
+        "downgraded_mean": 0.446,
+        "p_value": 0.0651,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "med_phd_yr",
+        "upgraded_mean": 2007.574,
+        "upgraded_med": 2008.0,
+        "stable_mean": 2006.453,
+        "stable_med": 2008.0,
+        "downgraded_mean": 2010.0,
+        "p_value": 0.4139,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "phd_std",
+        "upgraded_mean": 9.077,
+        "upgraded_med": 9.451,
+        "stable_mean": 9.895,
+        "stable_med": 9.708,
+        "downgraded_mean": 9.26,
+        "p_value": 0.1153,
+        "significant": "False",
+        "direction": "lower"
+      },
+      {
+        "feature": "pct_pre2000_phd",
+        "upgraded_mean": 0.241,
+        "upgraded_med": 0.22,
+        "stable_mean": 0.283,
+        "stable_med": 0.229,
+        "downgraded_mean": 0.197,
+        "p_value": 0.3024,
+        "significant": "False",
+        "direction": "lower"
+      },
+      {
+        "feature": "pct_post2010_phd",
+        "upgraded_mean": 0.459,
+        "upgraded_med": 0.462,
+        "stable_mean": 0.44,
+        "stable_med": 0.435,
+        "downgraded_mean": 0.508,
+        "p_value": 0.6107,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "n_unique_topics",
+        "upgraded_mean": 106.188,
+        "upgraded_med": 95.5,
+        "stable_mean": 96.68,
+        "stable_med": 73.0,
+        "downgraded_mean": 171.444,
+        "p_value": 0.0799,
+        "significant": "False",
+        "direction": "higher"
+      },
+      {
+        "feature": "topic_density",
+        "upgraded_mean": 1.497,
+        "upgraded_med": 1.462,
+        "stable_mean": 1.341,
+        "stable_med": 1.293,
+        "downgraded_mean": 2.527,
+        "p_value": 0.1183,
+        "significant": "False",
+        "direction": "higher"
+      }
+    ],
+    "logit_with_field_fe": {
+      "n": 505,
+      "n_upgraded": 47,
+      "pseudo_r2": 0.091,
+      "method": "L1-regularized",
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.042,
+          "odds_ratio": 0.958
+        },
+        {
+          "feature": "elite_share",
+          "coef": 0.302,
+          "odds_ratio": 1.353
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.575,
+          "odds_ratio": 0.563
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": -0.488,
+          "odds_ratio": 0.614
+        },
+        {
+          "feature": "multi_board",
+          "coef": 0.077,
+          "odds_ratio": 1.081
+        },
+        {
+          "feature": "board_size",
+          "coef": -0.377,
+          "odds_ratio": 0.686
+        }
+      ]
+    },
+    "logit_without_field_fe": {
+      "pseudo_r2": 0.0445,
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.016,
+          "odds_ratio": 0.985,
+          "p": 0.9249
+        },
+        {
+          "feature": "elite_share",
+          "coef": 0.268,
+          "odds_ratio": 1.308,
+          "p": 0.2118
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.747,
+          "odds_ratio": 0.474,
+          "p": 0.3084
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": -0.506,
+          "odds_ratio": 0.603,
+          "p": 0.042
+        },
+        {
+          "feature": "multi_board",
+          "coef": 0.101,
+          "odds_ratio": 1.107,
+          "p": 0.5533
+        },
+        {
+          "feature": "board_size",
+          "coef": -0.443,
+          "odds_ratio": 0.642,
+          "p": 0.1107
+        }
+      ]
+    }
+  },
+  "a2_trajectory_regression": {
+    "models": {
+      "base": {
+        "r2": 0.0397,
+        "adj_r2": 0.027,
+        "n": 536,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0264,
+            "se": 0.0121,
+            "p": 0.029
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0073,
+            "se": 0.0157,
+            "p": 0.6433
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.0102,
+            "se": 0.0071,
+            "p": 0.1495
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0196,
+            "se": 0.0116,
+            "p": 0.0929
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0237,
+            "se": 0.0211,
+            "p": 0.2611
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0315,
+            "se": 0.0146,
+            "p": 0.0311
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0016,
+            "se": 0.0104,
+            "p": 0.8789
+          }
+        ]
+      },
+      "field_fe": {
+        "r2": 0.1113,
+        "adj_r2": 0.0714,
+        "n": 536,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0209,
+            "se": 0.013,
+            "p": 0.1073
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0089,
+            "se": 0.0148,
+            "p": 0.5498
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.008,
+            "se": 0.0078,
+            "p": 0.3087
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0152,
+            "se": 0.0119,
+            "p": 0.2013
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0261,
+            "se": 0.0224,
+            "p": 0.2426
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0338,
+            "se": 0.0137,
+            "p": 0.0135
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0177,
+            "se": 0.0112,
+            "p": 0.113
+          }
+        ]
+      },
+      "field_tier_fe": {
+        "r2": 0.1125,
+        "adj_r2": 0.0672,
+        "n": 536,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0218,
+            "se": 0.0133,
+            "p": 0.101
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0094,
+            "se": 0.0139,
+            "p": 0.4962
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.0088,
+            "se": 0.0081,
+            "p": 0.2801
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0147,
+            "se": 0.0115,
+            "p": 0.2001
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0274,
+            "se": 0.0224,
+            "p": 0.2215
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0329,
+            "se": 0.0145,
+            "p": 0.023
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0181,
+            "se": 0.0113,
+            "p": 0.1081
+          }
+        ]
+      },
+      "publisher_fe": {
+        "r2": 0.1224,
+        "adj_r2": 0.0721,
+        "n": 536,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0256,
+            "se": 0.0133,
+            "p": 0.0538
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0085,
+            "se": 0.0142,
+            "p": 0.5475
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.0061,
+            "se": 0.0082,
+            "p": 0.4577
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0125,
+            "se": 0.0113,
+            "p": 0.2655
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0343,
+            "se": 0.0226,
+            "p": 0.1283
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0312,
+            "se": 0.0142,
+            "p": 0.028
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0146,
+            "se": 0.0109,
+            "p": 0.1807
+          },
+          {
+            "feature": "pub: Other",
+            "coef": -0.0581,
+            "se": 0.0381,
+            "p": 0.1278
+          },
+          {
+            "feature": "pub: Society/Association",
+            "coef": -0.0479,
+            "se": 0.0792,
+            "p": 0.5459
+          },
+          {
+            "feature": "pub: University Press",
+            "coef": -0.0826,
+            "se": 0.0465,
+            "p": 0.0754
+          }
+        ]
+      },
+      "full": {
+        "r2": 0.1299,
+        "adj_r2": 0.0687,
+        "n": 473,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0308,
+            "se": 0.0148,
+            "p": 0.0375
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0105,
+            "se": 0.0165,
+            "p": 0.5251
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.0046,
+            "se": 0.0085,
+            "p": 0.5922
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0074,
+            "se": 0.0146,
+            "p": 0.6109
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0393,
+            "se": 0.0264,
+            "p": 0.137
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0325,
+            "se": 0.0154,
+            "p": 0.0346
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0133,
+            "se": 0.0134,
+            "p": 0.323
+          },
+          {
+            "feature": "pct_female",
+            "coef": -0.0151,
+            "se": 0.0131,
+            "p": 0.2483
+          },
+          {
+            "feature": "med_phd_tier",
+            "coef": -0.0068,
+            "se": 0.01,
+            "p": 0.4937
+          },
+          {
+            "feature": "pub: Other",
+            "coef": -0.0584,
+            "se": 0.0453,
+            "p": 0.197
+          },
+          {
+            "feature": "pub: Society/Association",
+            "coef": -0.0459,
+            "se": 0.0833,
+            "p": 0.5817
+          },
+          {
+            "feature": "pub: University Press",
+            "coef": -0.1014,
+            "se": 0.0561,
+            "p": 0.0708
+          }
+        ]
+      }
+    },
+    "shapley": [
+      {
+        "feature": "multi_board",
+        "delta_r2": 0.01218
+      },
+      {
+        "feature": "mean_h",
+        "delta_r2": 0.00865
+      },
+      {
+        "feature": "board_size",
+        "delta_r2": 0.00773
+      },
+      {
+        "feature": "pct_female",
+        "delta_r2": 0.00203
+      },
+      {
+        "feature": "topic_density",
+        "delta_r2": 0.00143
+      },
+      {
+        "feature": "elite_share",
+        "delta_r2": 0.0008
+      },
+      {
+        "feature": "geo_hhi",
+        "delta_r2": 0.00049
+      },
+      {
+        "feature": "med_phd_tier",
+        "delta_r2": 0.00047
+      },
+      {
+        "feature": "inst_hhi",
+        "delta_r2": 0.00017
+      }
+    ],
+    "within_tier": [
+      {
+        "tier": "A*",
+        "n": 168,
+        "r2": 0.0904,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.066,
+            "p": 0.0364
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0303,
+            "p": 0.3927
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.0178,
+            "p": 0.3575
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0076,
+            "p": 0.8336
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0509,
+            "p": 0.3577
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0215,
+            "p": 0.5316
+          },
+          {
+            "feature": "topic_density",
+            "coef": -0.0336,
+            "p": 0.2267
+          },
+          {
+            "feature": "pct_female",
+            "coef": -0.0797,
+            "p": 0.0358
+          },
+          {
+            "feature": "med_phd_tier",
+            "coef": -0.0222,
+            "p": 0.3494
+          }
+        ]
+      },
+      {
+        "tier": "A",
+        "n": 176,
+        "r2": 0.1669,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0056,
+            "p": 0.6329
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0243,
+            "p": 0.0683
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.007,
+            "p": 0.4253
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0334,
+            "p": 0.0013
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0275,
+            "p": 0.0964
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0465,
+            "p": 0.0046
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0277,
+            "p": 0.0493
+          },
+          {
+            "feature": "pct_female",
+            "coef": 0.0155,
+            "p": 0.2348
+          },
+          {
+            "feature": "med_phd_tier",
+            "coef": 0.0045,
+            "p": 0.7234
+          }
+        ]
+      },
+      {
+        "tier": "B",
+        "n": 92,
+        "r2": 0.0477,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0074,
+            "p": 0.5776
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0,
+            "p": 0.9976
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": 0.003,
+            "p": 0.738
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0174,
+            "p": 0.2383
+          },
+          {
+            "feature": "multi_board",
+            "coef": 0.0009,
+            "p": 0.9364
+          },
+          {
+            "feature": "board_size",
+            "coef": -0.0001,
+            "p": 0.9942
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0131,
+            "p": 0.3456
+          },
+          {
+            "feature": "pct_female",
+            "coef": 0.0061,
+            "p": 0.5943
+          },
+          {
+            "feature": "med_phd_tier",
+            "coef": -0.0086,
+            "p": 0.3136
+          }
+        ]
+      },
+      {
+        "tier": "C",
+        "n": 37,
+        "r2": 0.3459,
+        "coefficients": [
+          {
+            "feature": "mean_h",
+            "coef": -0.0129,
+            "p": 0.4282
+          },
+          {
+            "feature": "elite_share",
+            "coef": -0.0168,
+            "p": 0.2906
+          },
+          {
+            "feature": "inst_hhi",
+            "coef": -0.0157,
+            "p": 0.1091
+          },
+          {
+            "feature": "geo_hhi",
+            "coef": -0.0067,
+            "p": 0.6116
+          },
+          {
+            "feature": "multi_board",
+            "coef": -0.0131,
+            "p": 0.3157
+          },
+          {
+            "feature": "board_size",
+            "coef": 0.0213,
+            "p": 0.0481
+          },
+          {
+            "feature": "topic_density",
+            "coef": 0.0121,
+            "p": 0.4183
+          },
+          {
+            "feature": "pct_female",
+            "coef": 0.0045,
+            "p": 0.7275
+          },
+          {
+            "feature": "med_phd_tier",
+            "coef": 0.0114,
+            "p": 0.5027
+          }
+        ]
+      }
+    ]
+  },
+  "a3_network_contagion": {
+    "n": 379,
+    "n_edges": 1633,
+    "bivariate_r": 0.071,
+    "bivariate_p": 0.166,
+    "r2_with_lag": 0.1026,
+    "r2_without_lag": 0.0992,
+    "delta_r2": 0.0034,
+    "lag_coefficient": -0.0202,
+    "lag_p": 0.3585,
+    "controls": [
+      {
+        "feature": "mean_h",
+        "coef": -0.0258,
+        "p": 0.1897
+      },
+      {
+        "feature": "elite_share",
+        "coef": 0.0003,
+        "p": 0.9883
+      },
+      {
+        "feature": "inst_hhi",
+        "coef": -0.0083,
+        "p": 0.3488
+      },
+      {
+        "feature": "board_size",
+        "coef": 0.0364,
+        "p": 0.0235
+      }
+    ]
+  },
+  "a4_topic_congruence": {
+    "n_journals": 515,
+    "correlations": [
+      {
+        "variable": "n_topics",
+        "r": 0.127,
+        "p": 0.0038
+      },
+      {
+        "variable": "topic_hhi",
+        "r": 0.015,
+        "p": 0.7386
+      },
+      {
+        "variable": "top3_topic_share",
+        "r": 0.046,
+        "p": 0.2931
+      },
+      {
+        "variable": "topic_per_member",
+        "r": -0.06,
+        "p": 0.1722
+      }
+    ],
+    "regression": {
+      "n": 517,
+      "r2": 0.1056,
+      "coefficients": [
+        {
+          "feature": "topic_hhi",
+          "coef": 0.0145,
+          "p": 0.3176
+        },
+        {
+          "feature": "topic_per_member",
+          "coef": 0.0226,
+          "p": 0.0427
+        },
+        {
+          "feature": "mean_h",
+          "coef": -0.0203,
+          "p": 0.1058
+        },
+        {
+          "feature": "elite_share",
+          "coef": -0.0092,
+          "p": 0.5783
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.0242,
+          "p": 0.0001
+        },
+        {
+          "feature": "board_size",
+          "coef": 0.0418,
+          "p": 0.0031
+        }
+      ]
+    },
+    "within_tier": [
+      {
+        "tier": "A*",
+        "n": 177,
+        "r": 0.074,
+        "p": 0.3303
+      },
+      {
+        "tier": "A",
+        "n": 192,
+        "r": -0.114,
+        "p": 0.1139
+      },
+      {
+        "tier": "B",
+        "n": 102,
+        "r": 0.043,
+        "p": 0.6643
+      }
+    ]
+  },
+  "a5_robustness": {
+    "quantile": {
+      "q25": {
+        "mean_h": {
+          "coef": -0.0102,
+          "p": 0.1371
+        },
+        "elite_share": {
+          "coef": -0.0084,
+          "p": 0.2606
+        },
+        "inst_hhi": {
+          "coef": 0.006,
+          "p": 0.3087
+        },
+        "geo_hhi": {
+          "coef": -0.0155,
+          "p": 0.0111
+        },
+        "multi_board": {
+          "coef": 0.004,
+          "p": 0.5303
+        },
+        "board_size": {
+          "coef": 0.0315,
+          "p": 0.0001
+        },
+        "topic_density": {
+          "coef": 0.0087,
+          "p": 0.1415
+        }
+      },
+      "q50": {
+        "mean_h": {
+          "coef": -0.0058,
+          "p": 0.3407
+        },
+        "elite_share": {
+          "coef": -0.0052,
+          "p": 0.4406
+        },
+        "inst_hhi": {
+          "coef": 0.0026,
+          "p": 0.6741
+        },
+        "geo_hhi": {
+          "coef": -0.0117,
+          "p": 0.0557
+        },
+        "multi_board": {
+          "coef": 0.0058,
+          "p": 0.3554
+        },
+        "board_size": {
+          "coef": 0.0258,
+          "p": 0.0001
+        },
+        "topic_density": {
+          "coef": 0.0138,
+          "p": 0.0275
+        }
+      },
+      "q75": {
+        "mean_h": {
+          "coef": -0.0127,
+          "p": 0.0724
+        },
+        "elite_share": {
+          "coef": 0.0128,
+          "p": 0.1004
+        },
+        "inst_hhi": {
+          "coef": -0.0015,
+          "p": 0.8525
+        },
+        "geo_hhi": {
+          "coef": -0.0082,
+          "p": 0.2716
+        },
+        "multi_board": {
+          "coef": 0.0127,
+          "p": 0.0676
+        },
+        "board_size": {
+          "coef": 0.0166,
+          "p": 0.0202
+        },
+        "topic_density": {
+          "coef": 0.0136,
+          "p": 0.0556
+        }
+      }
+    },
+    "winsorized": {
+      "r2": 0.1123,
+      "coefficients": {
+        "mean_h": {
+          "coef": -0.0197,
+          "p": 0.0966
+        },
+        "elite_share": {
+          "coef": -0.0103,
+          "p": 0.4054
+        },
+        "inst_hhi": {
+          "coef": -0.0089,
+          "p": 0.2565
+        },
+        "geo_hhi": {
+          "coef": -0.0126,
+          "p": 0.2453
+        },
+        "multi_board": {
+          "coef": 0.0232,
+          "p": 0.1785
+        },
+        "board_size": {
+          "coef": 0.0319,
+          "p": 0.0231
+        },
+        "topic_density": {
+          "coef": 0.017,
+          "p": 0.08
+        }
+      }
+    },
+    "subsample": {
+      "excl_A*": {
+        "n": 357,
+        "r2": 0.1806
+      },
+      "excl_A": {
+        "n": 333,
+        "r2": 0.1035
+      },
+      "excl_B": {
+        "n": 427,
+        "r2": 0.1298
+      },
+      "excl_C": {
+        "n": 491,
+        "r2": 0.1148
+      }
+    },
+    "bootstrap": {
+      "mean_h": {
+        "mean": -0.0217,
+        "ci_lo": -0.0484,
+        "ci_hi": 0.002,
+        "se": 0.013
+      },
+      "elite_share": {
+        "mean": -0.0099,
+        "ci_lo": -0.0362,
+        "ci_hi": 0.0168,
+        "se": 0.0135
+      },
+      "inst_hhi": {
+        "mean": -0.0098,
+        "ci_lo": -0.0294,
+        "ci_hi": 0.0032,
+        "se": 0.0084
+      },
+      "geo_hhi": {
+        "mean": -0.015,
+        "ci_lo": -0.0388,
+        "ci_hi": 0.0079,
+        "se": 0.0119
+      },
+      "multi_board": {
+        "mean": 0.0271,
+        "ci_lo": -0.0097,
+        "ci_hi": 0.0754,
+        "se": 0.0221
+      },
+      "board_size": {
+        "mean": 0.0323,
+        "ci_lo": 0.0063,
+        "ci_hi": 0.0612,
+        "se": 0.0144
+      },
+      "topic_density": {
+        "mean": 0.0179,
+        "ci_lo": -0.0043,
+        "ci_hi": 0.0401,
+        "se": 0.0114
+      }
+    },
+    "permutation": {
+      "observed_coef": 0.0274,
+      "n_permutations": 1000,
+      "perm_mean": 0.0006,
+      "perm_sd": 0.0119,
+      "empirical_p": 0.022
+    }
+  },
+  "a6_role_hierarchy": {
+    "n": 416,
+    "r2": 0.0712,
+    "coefficients": [
+      {
+        "feature": "leader_mean_h",
+        "coef": -0.0085,
+        "p": 0.5319
+      },
+      {
+        "feature": "member_mean_h",
+        "coef": -0.018,
+        "p": 0.204
+      },
+      {
+        "feature": "leader_elite",
+        "coef": 0.0017,
+        "p": 0.9061
+      },
+      {
+        "feature": "member_elite",
+        "coef": 0.0096,
+        "p": 0.604
+      }
+    ]
+  },
+  "a7_multiboard_decomposition": {
+    "descriptive": {
+      "multi_board": {
+        "label": "multi_board (3+)",
+        "n": 2561,
+        "n_with_h": 2437,
+        "mean_h": 29.1,
+        "median_h": 24.0,
+        "elite_pct": 0.776,
+        "leader_pct": 0.117
+      },
+      "single_board": {
+        "label": "single_board",
+        "n": 24418,
+        "n_with_h": 21433,
+        "mean_h": 20.0,
+        "median_h": 16.0,
+        "elite_pct": 0.538,
+        "leader_pct": 0.19
+      }
+    },
+    "h_index_test": {
+      "U": 33836764,
+      "p": 0.0,
+      "multi_median": 24.0,
+      "single_median": 16.0
+    },
+    "elite_test": {
+      "chi2": 529.52,
+      "p": 0.0
+    },
+    "base_model": {
+      "r2": 0.1125,
+      "n": 536,
+      "multi_board_coef": 0.0274,
+      "multi_board_p": 0.2215
+    },
+    "quality_model": {
+      "r2": 0.1165,
+      "adj_r2": 0.0574,
+      "n": 464,
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.0219,
+          "se": 0.0184,
+          "p": 0.2354
+        },
+        {
+          "feature": "elite_share",
+          "coef": -0.0195,
+          "se": 0.0165,
+          "p": 0.2392
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.0079,
+          "se": 0.0087,
+          "p": 0.3645
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": -0.0117,
+          "se": 0.0134,
+          "p": 0.3807
+        },
+        {
+          "feature": "multi_board",
+          "coef": 0.036,
+          "se": 0.0265,
+          "p": 0.1736
+        },
+        {
+          "feature": "board_size",
+          "coef": 0.035,
+          "se": 0.0157,
+          "p": 0.0257
+        },
+        {
+          "feature": "topic_density",
+          "coef": 0.0208,
+          "se": 0.0133,
+          "p": 0.1173
+        },
+        {
+          "feature": "multi_board_mean_h",
+          "coef": 0.0106,
+          "se": 0.0109,
+          "p": 0.3282
+        },
+        {
+          "feature": "multi_board_elite_pct",
+          "coef": 0.0142,
+          "se": 0.0129,
+          "p": 0.2693
+        },
+        {
+          "feature": "multi_board_leader_pct",
+          "coef": -0.0092,
+          "se": 0.0099,
+          "p": 0.3496
+        }
+      ]
+    }
+  },
+  "a8_freshness_mobility": {
+    "correlations": [
+      {
+        "feature": "mean_tenure",
+        "r": -0.031,
+        "p": 0.5039,
+        "n": 476
+      },
+      {
+        "feature": "pct_recent_appointees",
+        "r": 0.023,
+        "p": 0.6094,
+        "n": 476
+      },
+      {
+        "feature": "mean_career_moves",
+        "r": -0.095,
+        "p": 0.0549,
+        "n": 406
+      },
+      {
+        "feature": "pct_international",
+        "r": 0.01,
+        "p": 0.8393,
+        "n": 406
+      }
+    ],
+    "model6_full": {
+      "r2": 0.1676,
+      "adj_r2": 0.1008,
+      "n": 405,
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.0168,
+          "se": 0.0153,
+          "p": 0.2715
+        },
+        {
+          "feature": "elite_share",
+          "coef": -0.0131,
+          "se": 0.0144,
+          "p": 0.3621
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.0086,
+          "se": 0.0079,
+          "p": 0.2765
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": -0.0241,
+          "se": 0.0143,
+          "p": 0.0911
+        },
+        {
+          "feature": "multi_board",
+          "coef": 0.0445,
+          "se": 0.0301,
+          "p": 0.1388
+        },
+        {
+          "feature": "board_size",
+          "coef": 0.0249,
+          "se": 0.0148,
+          "p": 0.0922
+        },
+        {
+          "feature": "topic_density",
+          "coef": 0.028,
+          "se": 0.0153,
+          "p": 0.0672
+        },
+        {
+          "feature": "mean_tenure",
+          "coef": 0.0095,
+          "se": 0.0178,
+          "p": 0.5946
+        },
+        {
+          "feature": "pct_recent_appointees",
+          "coef": 0.0086,
+          "se": 0.0185,
+          "p": 0.6432
+        },
+        {
+          "feature": "mean_career_moves",
+          "coef": -0.0186,
+          "se": 0.0126,
+          "p": 0.1406
+        },
+        {
+          "feature": "pct_international",
+          "coef": -0.0078,
+          "se": 0.0145,
+          "p": 0.5909
+        }
+      ]
+    },
+    "freshness_model": {
+      "r2": 0.1238,
+      "n": 476,
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.0234,
+          "p": 0.1198
+        },
+        {
+          "feature": "elite_share",
+          "coef": -0.0082,
+          "p": 0.5931
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.0129,
+          "p": 0.0901
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": -0.0206,
+          "p": 0.0847
+        },
+        {
+          "feature": "multi_board",
+          "coef": 0.034,
+          "p": 0.1858
+        },
+        {
+          "feature": "board_size",
+          "coef": 0.0364,
+          "p": 0.0189
+        },
+        {
+          "feature": "topic_density",
+          "coef": 0.0271,
+          "p": 0.0666
+        },
+        {
+          "feature": "mean_tenure",
+          "coef": 0.0105,
+          "p": 0.5186
+        },
+        {
+          "feature": "pct_recent_appointees",
+          "coef": 0.0067,
+          "p": 0.7123
+        }
+      ]
+    }
+  },
+  "a9_propensity_matching": {
+    "note": "logit failed: Singular matrix"
+  },
+  "a10_split_trajectory": {
+    "n": 503,
+    "early_late_correlation": -0.453,
+    "model_a_no_control": {
+      "r2": 0.0954,
+      "adj_r2": 0.052,
+      "n": 503,
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.2106,
+          "se": 0.2467,
+          "p": 0.3934
+        },
+        {
+          "feature": "elite_share",
+          "coef": -0.7989,
+          "se": 0.2736,
+          "p": 0.0035
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.3689,
+          "se": 0.1885,
+          "p": 0.0503
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": 0.2669,
+          "se": 0.2331,
+          "p": 0.2521
+        },
+        {
+          "feature": "multi_board",
+          "coef": -0.0618,
+          "se": 0.216,
+          "p": 0.7746
+        },
+        {
+          "feature": "board_size",
+          "coef": -0.1659,
+          "se": 0.1324,
+          "p": 0.21
+        },
+        {
+          "feature": "topic_density",
+          "coef": 0.1136,
+          "se": 0.165,
+          "p": 0.4909
+        }
+      ]
+    },
+    "model_b_with_early_control": {
+      "r2": 0.3023,
+      "adj_r2": 0.2673,
+      "n": 503,
+      "early_slope_coef": -1.7469,
+      "early_slope_p": 0.0027,
+      "coefficients": [
+        {
+          "feature": "mean_h",
+          "coef": -0.3416,
+          "se": 0.1806,
+          "p": 0.0586
+        },
+        {
+          "feature": "elite_share",
+          "coef": -0.7956,
+          "se": 0.2129,
+          "p": 0.0002
+        },
+        {
+          "feature": "inst_hhi",
+          "coef": -0.3236,
+          "se": 0.1524,
+          "p": 0.0337
+        },
+        {
+          "feature": "geo_hhi",
+          "coef": 0.0997,
+          "se": 0.1539,
+          "p": 0.5171
+        },
+        {
+          "feature": "multi_board",
+          "coef": 0.0334,
+          "se": 0.2067,
+          "p": 0.8715
+        },
+        {
+          "feature": "board_size",
+          "coef": -0.2019,
+          "se": 0.1338,
+          "p": 0.1313
+        },
+        {
+          "feature": "topic_density",
+          "coef": 0.0808,
+          "se": 0.1515,
+          "p": 0.5938
+        }
+      ]
+    },
+    "features_surviving_control": [
+      "mean_h",
+      "elite_share",
+      "inst_hhi"
+    ]
+  }
+}

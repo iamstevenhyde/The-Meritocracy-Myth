@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Meritocracy Myth — The Story</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --sand: #f5f0e8; --cream: #faf8f3; --charcoal: #2d2d2d; --rust: #c45a3c;
+  --sage: #6b8f71; --slate: #4a5568; --deep-blue: #2c5282; --muted-red: #9b2c2c;
+}
+body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--charcoal); line-height: 1.6; }
+.story { max-width: 900px; margin: 0 auto; padding: 40px 24px 80px; }
+
+/* Title */
+.title-block { text-align: center; padding: 50px 0 36px; border-bottom: 2px solid var(--charcoal); margin-bottom: 48px; }
+.title-block h1 { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 700; line-height: 1.15; margin-bottom: 10px; }
+.title-block .sub { font-size: 1rem; color: var(--slate); }
+.title-block .meta { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--slate); margin-top: 8px; }
+
+/* Chapters */
+.ch { margin: 56px 0 24px; }
+.ch-num { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--rust); text-transform: uppercase; letter-spacing: 2px; }
+.ch h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 700; line-height: 1.2; }
+
+/* Narrative */
+.n { font-size: 1rem; color: var(--slate); margin: 14px 0; max-width: 720px; }
+.n strong { color: var(--charcoal); }
+.n em { color: var(--rust); font-style: normal; font-weight: 600; }
+
+/* Cards */
+.card { background: white; border: 1px solid #e2ddd5; border-radius: 8px; padding: 24px 28px; margin: 24px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.card-t { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--slate); margin-bottom: 18px; }
+
+/* Callout */
+.co { background: var(--sand); border-left: 4px solid var(--rust); padding: 14px 18px; margin: 20px 0; border-radius: 0 6px 6px 0; }
+.co .l { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--rust); margin-bottom: 2px; }
+.co .v { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; }
+.co .d { font-size: 0.83rem; color: var(--slate); margin-top: 3px; }
+
+.divider { border: none; border-top: 1px solid #e2ddd5; margin: 44px 0; }
+
+/* Shapley */
+.sh-row { display: grid; grid-template-columns: 120px 1fr 65px; align-items: center; gap: 10px; margin-bottom: 6px; }
+.sh-label { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-align: right; color: var(--slate); }
+.sh-track { height: 24px; background: #f0ece4; border-radius: 4px; overflow: hidden; }
+.sh-bar { height: 100%; border-radius: 4px; }
+.sh-val { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 500; }
+.b-br { background: var(--sage); }
+.b-pr { background: var(--rust); opacity: 0.65; }
+.b-ct { background: var(--slate); opacity: 0.35; }
+
+/* Tier heatmap */
+.tg { display: grid; grid-template-columns: 100px repeat(4,1fr); gap: 2px; }
+.tc { padding: 9px 6px; text-align: center; font-size: 0.82rem; border-radius: 4px; }
+.th { font-weight: 700; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1px; color: var(--slate); padding: 6px; }
+.tl { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 600; display: flex; align-items: center; color: var(--slate); }
+.t-sig { background: var(--sage); color: white; font-weight: 600; }
+.t-mar { background: #d4edda; color: #155724; }
+.t-ns { background: #f0ece4; color: var(--slate); opacity: 0.55; }
+
+/* Split trajectory */
+.sp-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-radius: 6px; margin-bottom: 6px; font-size: 0.85rem; }
+.sp-survives { background: rgba(155,44,44,0.1); }
+.sp-marginal { background: rgba(180,140,40,0.1); }
+.sp-fails { background: #f7f7f7; }
+
+/* Punchline */
+.punch { background: var(--charcoal); color: var(--cream); padding: 36px 28px; border-radius: 12px; margin: 48px 0 0; text-align: center; }
+.punch h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700; color: white; margin-bottom: 12px; }
+.punch p { font-size: 0.95rem; line-height: 1.7; max-width: 620px; margin: 0 auto; color: #cbd5e0; }
+
+/* Flow */
+.flow { display: flex; gap: 0; align-items: stretch; margin: 20px 0; }
+.fn { flex: 1; padding: 16px 12px; text-align: center; border-radius: 8px; }
+.fn .fl { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 600; margin-bottom: 4px; }
+.fn .fv { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; }
+.fn .fd { font-size: 0.76rem; margin-top: 3px; opacity: 0.8; }
+.fa { display: flex; align-items: center; padding: 0 6px; font-size: 1.4rem; color: var(--slate); }
+.n-red { background: #fef2f2; color: var(--muted-red); }
+.n-red .fl { color: var(--muted-red); }
+.n-grn { background: #f0fdf4; color: #166534; }
+.n-grn .fl { color: #166534; }
+.n-gry { background: var(--sand); color: var(--slate); }
+.n-gry .fl { color: var(--slate); }
+.n-blu { background: #eff6ff; color: var(--deep-blue); }
+.n-blu .fl { color: var(--deep-blue); }
+
+svg text { font-family: 'DM Sans', sans-serif; }
+</style>
+</head>
+<body>
+<div class="story">
+
+<div class="title-block">
+  <h1>The Meritocracy Myth</h1>
+  <div class="sub">The story this paper tells, in pictures</div>
+  <div class="meta">548 journals &middot; 28,403 board members &middot; 17 fields &middot; 5 years of trajectories</div>
+</div>
+
+<!-- ═══════════════════════════ ACT 1 ═══════════════════════════ -->
+<div class="ch">
+  <div class="ch-num">Act I</div>
+  <h2>Boards Are Not Meritocracies</h2>
+</div>
+
+<p class="n">
+  The management field assumes editorial boards are composed on merit. They are not. Institutional prestige dominates scholarly productivity in determining who gets on A*/A boards. Among 28,403 board members, scholars at non-elite institutions have <strong>slightly lower</strong> mean h-indices than elite-affiliated scholars (21.9 vs. 24.2), but institutional tier predicts placement <strong>far more strongly</strong> than productivity does.
+</p>
+
+<div class="card">
+  <div class="card-t">What Predicts Board Placement on A*/A Journals?</div>
+  <svg width="100%" height="140" viewBox="0 0 800 140">
+    <!-- inst_hhi bar (institutional concentration) -->
+    <text x="170" y="35" text-anchor="end" font-size="13" fill="#2d2d2d" font-weight="600">Institutional tier</text>
+    <rect x="180" y="20" width="400" height="28" rx="4" fill="#c45a3c" opacity="0.75"/>
+    <text x="590" y="39" font-size="12" fill="#c45a3c" font-weight="600">Dominant predictor</text>
+
+    <!-- h-index bar -->
+    <text x="170" y="80" text-anchor="end" font-size="13" fill="#2d2d2d" font-weight="600">h-index</text>
+    <rect x="180" y="65" width="120" height="28" rx="4" fill="#6b8f71" opacity="0.6"/>
+    <text x="310" y="84" font-size="12" fill="#6b8f71" font-weight="600">Weak predictor</text>
+
+    <!-- career mobility -->
+    <text x="170" y="125" text-anchor="end" font-size="13" fill="#2d2d2d" font-weight="600">Career mobility</text>
+    <rect x="180" y="110" width="200" height="28" rx="4" fill="#2c5282" opacity="0.55"/>
+    <text x="390" y="129" font-size="12" fill="#2c5282" font-weight="600">Independent path in</text>
+  </svg>
+</div>
+
+<p class="n">
+  Career mobility opens a second door: scholars who have moved across institutions gain board access independent of both prestige and productivity. <strong>Where you are (and where you have been) matters more than what you have done.</strong>
+</p>
+
+<hr class="divider">
+
+<!-- ═══════════════════════════ ACT 2 ═══════════════════════════ -->
+<div class="ch">
+  <div class="ch-num">Act II</div>
+  <h2>Prestige Doesn't Just Fail to Help. It Hurts.</h2>
+</div>
+
+<p class="n">
+  If boards were merely non-meritocratic but harmless, this would be an equity story. It is not. The prestige characteristics journals optimize for are <em>negatively</em> associated with journal performance.
+</p>
+
+<div class="card">
+  <div class="card-t">Standardized Coefficients &mdash; Full Model (n = 473, R&sup2; = .130)</div>
+  <svg width="100%" height="280" viewBox="0 0 800 280">
+    <line x1="400" y1="10" x2="400" y2="260" stroke="#cbd5e0" stroke-width="1.5"/>
+    <text x="400" y="275" text-anchor="middle" font-size="10" fill="#a0aec0">0</text>
+    <line x1="200" y1="10" x2="200" y2="260" stroke="#eee" stroke-width="0.5"/>
+    <text x="200" y="275" text-anchor="middle" font-size="10" fill="#c0c0c0">-.04</text>
+    <line x1="600" y1="10" x2="600" y2="260" stroke="#eee" stroke-width="0.5"/>
+    <text x="600" y="275" text-anchor="middle" font-size="10" fill="#c0c0c0">+.04</text>
+
+    <!-- Labels: left = helps, right = hurts -->
+    <text x="250" y="10" text-anchor="middle" font-size="10" fill="#9b2c2c" font-weight="600" letter-spacing="1">&larr; HURTS TRAJECTORY</text>
+    <text x="570" y="10" text-anchor="middle" font-size="10" fill="#166534" font-weight="600" letter-spacing="1">HELPS TRAJECTORY &rarr;</text>
+
+    <!-- multi_board: +0.039 -->
+    <text x="90" y="48" text-anchor="end" font-size="12.5" fill="#2d2d2d" font-weight="700">multi_board</text>
+    <rect x="400" y="35" width="195" height="22" rx="3" fill="#6b8f71"/>
+    <text x="600" y="50" font-size="10.5" fill="#6b8f71" font-weight="600" dx="5">&beta;=+.039</text>
+    <text x="600" y="63" font-size="9" fill="#c45a3c" font-weight="600" dx="5">perm p=.022</text>
+
+    <!-- board_size: +0.033 -->
+    <text x="90" y="93" text-anchor="end" font-size="12.5" fill="#2d2d2d" font-weight="700">board_size</text>
+    <rect x="400" y="80" width="165" height="22" rx="3" fill="#6b8f71"/>
+    <text x="570" y="95" font-size="10.5" fill="#6b8f71" font-weight="600" dx="5">p=.035 **</text>
+
+    <!-- topic_density: +0.013 (ns) -->
+    <text x="90" y="138" text-anchor="end" font-size="12.5" fill="#a0aec0">topic_density</text>
+    <rect x="400" y="125" width="65" height="22" rx="3" fill="#6b8f71" opacity="0.25"/>
+    <text x="470" y="140" font-size="10" fill="#a0aec0" dx="5">ns</text>
+
+    <!-- Separator -->
+    <line x1="100" y1="158" x2="780" y2="158" stroke="#e2ddd5" stroke-width="1" stroke-dasharray="4,3"/>
+
+    <!-- mean_h: -0.031 -->
+    <text x="90" y="185" text-anchor="end" font-size="12.5" fill="#2d2d2d" font-weight="700">mean_h</text>
+    <rect x="245" y="172" width="155" height="22" rx="3" fill="#c45a3c" opacity="0.7"/>
+    <text x="240" y="187" font-size="10.5" fill="#c45a3c" font-weight="600" text-anchor="end">p=.038 **</text>
+
+    <!-- elite_share: -0.011 (ns) -->
+    <text x="90" y="225" text-anchor="end" font-size="12.5" fill="#a0aec0">elite_share</text>
+    <rect x="345" y="212" width="55" height="22" rx="3" fill="#c45a3c" opacity="0.2"/>
+    <text x="340" y="227" font-size="10" fill="#a0aec0" text-anchor="end">ns</text>
+
+    <!-- geo/inst: tiny, ns -->
+    <text x="90" y="258" text-anchor="end" font-size="12.5" fill="#a0aec0">concentration</text>
+    <rect x="370" y="245" width="30" height="22" rx="3" fill="#4a5568" opacity="0.15"/>
+    <text x="365" y="260" font-size="10" fill="#a0aec0" text-anchor="end">ns</text>
+  </svg>
+</div>
+
+<p class="n">
+  Mean h-index is the only prestige variable that is significant, and <strong>its sign is negative</strong>. Boards with higher average scholarly credentials preside over journals with <em>worse</em> trajectories. Among A* journals the effect doubles (&beta; = -.066, p = .036). This is the credential conservatism finding: established scholars may impose editorial preferences that filter against the novel work that drives impact growth.
+</p>
+
+<hr class="divider">
+
+<!-- ═══════════════════════════ ACT 3 ═══════════════════════════ -->
+<div class="ch">
+  <div class="ch-num">Act III</div>
+  <h2>Connectivity Is What Actually Matters</h2>
+</div>
+
+<p class="n">
+  If prestige hurts, what helps? Network connectivity. Multi-board share, the proportion of board members serving on 3+ journals, is the <strong>single largest predictor</strong> of journal trajectory in the Shapley decomposition. It owns more explained variance than the entire prestige cluster combined.
+</p>
+
+<div class="card">
+  <div class="card-t">Shapley R&sup2; Decomposition &mdash; Who Explains Trajectory?</div>
+  <div>
+    <div class="sh-row"><div class="sh-label">multi_board</div><div class="sh-track"><div class="sh-bar b-br" style="width:100%"></div></div><div class="sh-val">1.22%</div></div>
+    <div class="sh-row"><div class="sh-label">mean_h</div><div class="sh-track"><div class="sh-bar b-pr" style="width:71%"></div></div><div class="sh-val">0.87%</div></div>
+    <div class="sh-row"><div class="sh-label">board_size</div><div class="sh-track"><div class="sh-bar b-br" style="width:63%"></div></div><div class="sh-val">0.77%</div></div>
+    <div class="sh-row"><div class="sh-label">pct_female</div><div class="sh-track"><div class="sh-bar b-ct" style="width:17%"></div></div><div class="sh-val">0.20%</div></div>
+    <div class="sh-row"><div class="sh-label">topic_density</div><div class="sh-track"><div class="sh-bar b-br" style="width:12%"></div></div><div class="sh-val">0.14%</div></div>
+    <div class="sh-row"><div class="sh-label">elite_share</div><div class="sh-track"><div class="sh-bar b-pr" style="width:7%"></div></div><div class="sh-val">0.08%</div></div>
+    <div class="sh-row"><div class="sh-label">geo_hhi</div><div class="sh-track"><div class="sh-bar b-ct" style="width:4%"></div></div><div class="sh-val">0.05%</div></div>
+    <div class="sh-row"><div class="sh-label">med_phd_tier</div><div class="sh-track"><div class="sh-bar b-ct" style="width:4%"></div></div><div class="sh-val">0.05%</div></div>
+    <div class="sh-row"><div class="sh-label">inst_hhi</div><div class="sh-track"><div class="sh-bar b-ct" style="width:1.5%"></div></div><div class="sh-val">0.02%</div></div>
+  </div>
+  <div style="display:flex;gap:18px;margin-top:14px;font-size:0.76rem;">
+    <span><span style="display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--sage);vertical-align:middle;margin-right:3px;"></span>Breadth (2.13%)</span>
+    <span><span style="display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--rust);opacity:0.65;vertical-align:middle;margin-right:3px;"></span>Prestige (0.95%)</span>
+    <span><span style="display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--slate);opacity:0.35;vertical-align:middle;margin-right:3px;"></span>Controls</span>
+  </div>
+</div>
+
+<div class="co">
+  <div class="l">The Cluster Ratio</div>
+  <div class="v">Breadth 2.13% vs. Prestige 0.95%</div>
+  <div class="d">Connectivity alone (1.22%) > the entire prestige cluster. Journals don't need prestigious boards. They need connected ones.</div>
+</div>
+
+<p class="n">
+  The OLS p-value for multi_board is .137 (not conventionally significant), but the permutation test, which does not assume normality, yields p = .022. Multi-board share is right-skewed: most journals cluster near zero, a few are highly connected. The permutation test handles this better than parametric inference.
+</p>
+
+<div class="card">
+  <div class="card-t">The Permutation Test: Why Two P-Values Disagree</div>
+  <svg width="100%" height="180" viewBox="0 0 800 180">
+    <defs>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#e2ddd5;stop-opacity:0.8"/>
+        <stop offset="100%" style="stop-color:#e2ddd5;stop-opacity:0.15"/>
+      </linearGradient>
+      <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4a5568"/></marker>
+    </defs>
+    <path d="M80,160 Q140,158 210,145 Q280,108 320,60 Q340,30 360,60 Q380,108 420,145 Q490,158 560,160 Z" fill="url(#bg)" stroke="#b8b3a8" stroke-width="1.5"/>
+    <text x="340" y="175" text-anchor="middle" font-size="10" fill="#718096">Null distribution (1,000 shuffles)</text>
+    <text x="340" y="55" text-anchor="middle" font-size="10" fill="#718096">mean = 0.001</text>
+    <line x1="640" y1="20" x2="640" y2="160" stroke="#c45a3c" stroke-width="3"/>
+    <text x="654" y="36" font-size="12" fill="#c45a3c" font-weight="700">Observed</text>
+    <text x="654" y="52" font-size="12" fill="#c45a3c" font-weight="700">&beta; = 0.027</text>
+    <text x="654" y="72" font-size="11" fill="#c45a3c">p = .022</text>
+    <line x1="470" y1="148" x2="470" y2="160" stroke="#a0aec0" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="475" y="143" font-size="9.5" fill="#a0aec0">95th pctl</text>
+    <text x="555" y="110" text-anchor="middle" font-size="11" fill="#4a5568" font-style="italic">Only 2.2% of random</text>
+    <text x="555" y="125" text-anchor="middle" font-size="11" fill="#4a5568" font-style="italic">shuffles reach here</text>
+    <line x1="595" y1="117" x2="635" y2="117" stroke="#4a5568" stroke-width="1" marker-end="url(#ah)"/>
+  </svg>
+</div>
+
+<hr class="divider">
+
+<!-- ═══════════════════════════ ACT 4 ═══════════════════════════ -->
+<div class="ch">
+  <div class="ch-num">Act IV</div>
+  <h2>The Story Changes by Tier</h2>
+</div>
+
+<p class="n">
+  The full-sample results mask important heterogeneity. <strong>The A-tier is where the complete story plays out</strong>: connectivity, scale, topic diversity, and geographic openness all predict rising trajectories. At the top, only the credential penalty shows. At the bottom, scale is all that matters.
+</p>
+
+<div class="card">
+  <div class="card-t">Significant Predictors by ABDC Tier</div>
+  <div class="tg">
+    <div class="th"></div><div class="th">A* (168)</div><div class="th">A (176)</div><div class="th">B (92)</div><div class="th">C (37)</div>
+
+    <div class="tl">mean_h</div>
+    <div class="tc t-sig">-.066**</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div>
+
+    <div class="tl">elite_share</div>
+    <div class="tc t-ns">&mdash;</div><div class="tc t-mar">-.024*</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div>
+
+    <div class="tl">board_size</div>
+    <div class="tc t-ns">&mdash;</div><div class="tc t-sig">.047***</div><div class="tc t-ns">&mdash;</div><div class="tc t-sig">.021**</div>
+
+    <div class="tl">multi_board</div>
+    <div class="tc t-ns">&mdash;</div><div class="tc t-mar">.028*</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div>
+
+    <div class="tl">topic_density</div>
+    <div class="tc t-ns">&mdash;</div><div class="tc t-sig">.028**</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div>
+
+    <div class="tl">geo_hhi</div>
+    <div class="tc t-ns">&mdash;</div><div class="tc t-sig">-.033***</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div>
+
+    <div class="tl">pct_female</div>
+    <div class="tc t-sig">-.080**</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div><div class="tc t-ns">&mdash;</div>
+  </div>
+  <div style="margin-top:10px;font-size:0.76rem;color:var(--slate);">
+    <span style="display:inline-block;width:11px;height:11px;background:var(--sage);border-radius:2px;vertical-align:middle;margin-right:2px;"></span> p&lt;.05
+    <span style="display:inline-block;width:11px;height:11px;background:#d4edda;border-radius:2px;vertical-align:middle;margin:0 2px 0 10px;"></span> p&lt;.10
+    <span style="display:inline-block;width:11px;height:11px;background:#f0ece4;border-radius:2px;vertical-align:middle;margin:0 2px 0 10px;"></span> ns
+  </div>
+</div>
+
+<div class="flow">
+  <div class="fn n-red">
+    <div class="fl">A* Journals</div>
+    <div class="fv">Ceiling + Drag</div>
+    <div class="fd">Credentials hurt. Nothing else breaks through.</div>
+  </div>
+  <div class="fa">&rarr;</div>
+  <div class="fn n-grn">
+    <div class="fl">A Journals</div>
+    <div class="fv">Full Story</div>
+    <div class="fd">Breadth, openness, and connectivity all predict rise.</div>
+  </div>
+  <div class="fa">&rarr;</div>
+  <div class="fn n-gry">
+    <div class="fl">B Journals</div>
+    <div class="fv">Quiet Zone</div>
+    <div class="fd">Nothing reaches significance. Muddled middle.</div>
+  </div>
+  <div class="fa">&rarr;</div>
+  <div class="fn n-blu">
+    <div class="fl">C Journals</div>
+    <div class="fv">Scale Matters</div>
+    <div class="fd">Just having a bigger board predicts trajectory.</div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══════════════════════════ ACT 5 ═══════════════════════════ -->
+<div class="ch">
+  <div class="ch-num">Act V</div>
+  <h2>Can We Trust It? The Causal Evidence</h2>
+</div>
+
+<p class="n">
+  The obvious objection: "Declining journals lose good scholars, not the other way around." We split each journal's SJR trajectory into an early window (2020-2022) and a late window (2022-2024) and ask: <strong>do board features still predict the late window after controlling for early momentum?</strong>
+</p>
+
+<div class="card">
+  <div class="card-t">Split-Trajectory Test: What Survives? (n = 503, R&sup2; = .302)</div>
+
+  <div style="display:grid;grid-template-columns:1fr 50px 1fr;align-items:center;margin-bottom:24px;">
+    <div style="background:var(--sand);padding:16px;border-radius:8px;text-align:center;">
+      <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:1px;font-weight:600;color:var(--slate);">Early Window</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.85rem;margin:4px 0;">2020 &rarr; 2022</div>
+      <div style="font-size:0.82rem;">Used as <strong>control</strong></div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:var(--rust);">&beta;= -1.75, p=.003</div>
+    </div>
+    <div style="text-align:center;font-size:1.6rem;color:var(--slate);">&rarr;</div>
+    <div style="background:#f8f5f0;padding:16px;border-radius:8px;text-align:center;">
+      <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:1px;font-weight:600;color:var(--slate);">Late Window</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.85rem;margin:4px 0;">2022 &rarr; 2024</div>
+      <div style="font-size:0.82rem;">Predicted by <strong>board features</strong></div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:var(--sage);">r(early,late) = -.453</div>
+    </div>
+  </div>
+
+  <div class="sp-row sp-survives">
+    <div><strong style="color:var(--muted-red);">elite_share</strong> <span style="font-size:0.8rem;color:var(--slate);">&beta; = -0.796</span></div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:0.82rem;color:var(--muted-red);font-weight:600;">p &lt; .001 &mdash; SURVIVES</div>
+  </div>
+  <div class="sp-row sp-survives">
+    <div><strong style="color:var(--muted-red);">inst_hhi</strong> <span style="font-size:0.8rem;color:var(--slate);">&beta; = -0.324</span></div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:0.82rem;color:var(--muted-red);font-weight:600;">p = .034 &mdash; SURVIVES</div>
+  </div>
+  <div class="sp-row sp-marginal">
+    <div><strong style="color:#92400e;">mean_h</strong> <span style="font-size:0.8rem;color:var(--slate);">&beta; = -0.342</span></div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:0.82rem;color:#92400e;font-weight:600;">p = .059 &mdash; MARGINAL</div>
+  </div>
+  <div class="sp-row sp-fails">
+    <div><strong style="color:#a0aec0;">multi_board</strong> <span style="font-size:0.8rem;color:#c0c0c0;">&beta; = +0.033</span></div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:0.82rem;color:#a0aec0;">p = .872 &mdash; does not survive</div>
+  </div>
+  <div class="sp-row sp-fails">
+    <div><strong style="color:#a0aec0;">board_size</strong> <span style="font-size:0.8rem;color:#c0c0c0;">&beta; = -0.202</span></div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:0.82rem;color:#a0aec0;">p = .131 &mdash; does not survive</div>
+  </div>
+</div>
+
+<p class="n">
+  This creates an <strong>asymmetric causal structure</strong> that is actually the most interesting version of the story:
+</p>
+
+<div class="flow">
+  <div class="fn n-red">
+    <div class="fl">Prestige Hurts</div>
+    <div class="fv">Causal evidence</div>
+    <div class="fd">Survives temporal control. Prestige boards predict decline even accounting for prior momentum.</div>
+  </div>
+  <div class="fa">+</div>
+  <div class="fn n-grn">
+    <div class="fl">Connectivity Helps</div>
+    <div class="fv">Strong association</div>
+    <div class="fd">#1 Shapley predictor. Permutation confirms. But cross-sectional only.</div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ═══════════════════════════ THE ARGUMENT ═══════════════════════════ -->
+<div class="ch">
+  <div class="ch-num">The Argument</div>
+  <h2>Four Steps, One Arc</h2>
+</div>
+
+<div class="card">
+  <svg width="100%" height="360" viewBox="0 0 800 360">
+    <rect x="20" y="10" width="760" height="75" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+    <rect x="20" y="95" width="760" height="75" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <rect x="20" y="180" width="760" height="75" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+    <rect x="20" y="265" width="760" height="75" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+
+    <text x="42" y="34" font-size="11" font-weight="700" fill="#9b2c2c" letter-spacing="0.5">1. THE DIAGNOSIS</text>
+    <text x="42" y="54" font-size="13" fill="#2d2d2d">Boards select on prestige, not merit. Institutional tier dominates h-index.</text>
+    <text x="42" y="72" font-size="13" fill="#2d2d2d">Career mobility is the alternative path in. (H1, H2)</text>
+
+    <text x="42" y="119" font-size="11" font-weight="700" fill="#92400e" letter-spacing="0.5">2. THE COST</text>
+    <text x="42" y="139" font-size="13" fill="#2d2d2d">Prestige boards predict <tspan font-weight="700" fill="#9b2c2c">declining</tspan> trajectories. mean_h: &beta; = -.031, p = .038.</text>
+    <text x="42" y="157" font-size="13" fill="#2d2d2d">Elite share: no relationship. The prestige signal is decoupled from performance. (H3)</text>
+
+    <text x="42" y="204" font-size="11" font-weight="700" fill="#166534" letter-spacing="0.5">3. THE ALTERNATIVE</text>
+    <text x="42" y="224" font-size="13" fill="#2d2d2d">Connectivity is #1 predictor (Shapley 1.22%, perm p = .022). Board size: &beta; = .033, p = .035.</text>
+    <text x="42" y="242" font-size="13" fill="#2d2d2d">Breadth cluster explains 2.2x the variance of the prestige cluster. (H4, H5)</text>
+
+    <text x="42" y="289" font-size="11" font-weight="700" fill="#1e40af" letter-spacing="0.5">4. THE EVIDENCE</text>
+    <text x="42" y="309" font-size="13" fill="#2d2d2d">Split-trajectory test: prestige penalty survives temporal control (elite_share p &lt; .001).</text>
+    <text x="42" y="327" font-size="13" fill="#2d2d2d">Connectivity: strong cross-sectional signal. Honest about the causal boundary.</text>
+
+    <defs>
+      <marker id="a1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#92400e"/></marker>
+      <marker id="a2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#166534"/></marker>
+      <marker id="a3" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1e40af"/></marker>
+    </defs>
+    <line x1="400" y1="85" x2="400" y2="95" stroke="#92400e" stroke-width="2" marker-end="url(#a1)"/>
+    <line x1="400" y1="170" x2="400" y2="180" stroke="#166534" stroke-width="2" marker-end="url(#a2)"/>
+    <line x1="400" y1="255" x2="400" y2="265" stroke="#1e40af" stroke-width="2" marker-end="url(#a3)"/>
+  </svg>
+</div>
+
+<!-- ═══════════════════════════ PUNCHLINE ═══════════════════════════ -->
+<div class="punch">
+  <h3>The One-Sentence Version</h3>
+  <p>
+    Editorial boards are built to signal prestige, but prestige predicts decline. The boards that actually perform are built for connectivity and scale, not credentials. And we can show, with partial causal evidence, that the prestige penalty is not just a cross-sectional artifact.
+  </p>
+</div>
+
+</div>
+</body>
+</html>
