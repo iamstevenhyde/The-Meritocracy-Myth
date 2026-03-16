@@ -28,6 +28,7 @@ The-Meritocracy-Myth/
     editorial_boards.json       # 28,403 board members across 548+ journals (114MB)
     abdc_sjr_combined.json      # ABDC ratings + SJR percentiles + trajectories (9MB)
     institution_controls.csv    # IPEDS/NCSES institutional controls
+    game.duckdb                 # Pre-joined DuckDB database (faster ad-hoc queries)
     u3_compact.json             # Rising B/C journal data (dashboard)
     u6_compact.json             # Editorial network data (dashboard)
     u8_compact.json             # Carnegie movers data (dashboard)
@@ -36,6 +37,13 @@ The-Meritocracy-Myth/
   manuscript/                   # Paper drafts
     Hyde_Steele_Meritocracy_Myth_AMLE.docx  # Current draft (tracked changes from Mar 16 update)
     results_story.html          # Visual results walkthrough
+    paper_build/                # Assembly pipeline
+      sections/                 # Section drafts as markdown (abstract, intro, theory, methods, results, discussion)
+      figures/                  # Figure 1 (coefficient plot), Figure 2 (typology boxplot)
+      assemble_paper.py         # Assembles final .docx from sections + tables
+      paper_tables.py           # Table 1-5 generators
+      paper_figures.py          # Figure renderers
+      paper_styles.py           # AMLE formatting templates
   dashboard/
     dashboard.html              # Interactive research dashboard (open in browser)
   literature/                   # Reference materials
@@ -112,7 +120,7 @@ The manuscript is a .docx with tracked changes (author="Steven"). To edit:
 
 ## Useful Claude Code Skills
 
-If you have the anthropics-skills repo installed, these skills are directly relevant:
+### Steven's Custom Skills (anthropics-skills + research skills)
 
 | Skill | Use For |
 |-------|---------|
@@ -124,8 +132,20 @@ If you have the anthropics-skills repo installed, these skills are directly rele
 | `/research:journal-style-analyzer` | Analyze AMLE exemplar articles for style patterns |
 | `/research:submission-ready` | Pre-submission quality gate |
 | `/research:read-aloud` | Convert draft to audio MP3 for review by listening |
+| `/research:intro-builder` | Build introductions using Barney, Lange & Pfarrer, Grant & Pollock frameworks |
 | `/my-voice` | Transform AI-generated text to match Steven's academic voice |
 | `/analyze` | Full analysis pipeline runner |
+
+### Scientific Skills Collection (claude-scientific-skills repo, if installed)
+
+| Skill | Use For |
+|-------|---------|
+| `scientific-writing` | Research writing with verified citations |
+| `citation-management` | Search Google Scholar, PubMed, CrossRef; generate BibTeX |
+| `literature-review` | Systematic lit reviews with multi-database search |
+| `peer-review` | Manuscript evaluation (methodology, stats, design) |
+| `statistical-analysis` | Test selection, assumption checking, APA reporting |
+| `doc-coauthoring` | Structured 3-stage co-authoring workflow |
 
 ## Useful MCP Servers
 
